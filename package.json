@@ -9,15 +9,18 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@curtishughes/pixel-editor": "^4.0.1",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.5",
     "@mui/material": "^7.3.5",
+    "pixelartui-react": "^0.4.45",
     "preact": "^10.27.2"
   },
   "devDependencies": {
     "@preact/preset-vite": "^2.10.2",
     "@types/node": "^24.6.0",
+    "baseline-browser-mapping": "^2.9.14",
     "typescript": "~5.9.3",
     "vite": "^7.1.7"
   }
